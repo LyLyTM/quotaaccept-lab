@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "quotaaccept-lab"
+version = "0.1.0"
+description = "Exact small-case laboratory for QuotaAccept optimal sequential verification in multi-candidate speculative decoding (arXiv:2612.31275)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.setuptools]
+packages = ["quotaaccept_lab"]
